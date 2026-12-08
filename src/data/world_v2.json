@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-08 v3.3 (246명 · 60개 세력 · 해동·동영·팔번선단·육선문·휘주상방 보강)",
+  "version": "2026-12-08 v3.3 (255명 · 60개 세력 · 해동·동영·팔번선단·육선문·휘주상방·동창·금의위 보강)",
   "locations": [
     {
       "id": "luoyang",
@@ -4466,6 +4466,150 @@
       "portraitFraming": "upperbody"
     },
     {
+      "name": "은미향",
+      "title": "동창 감찰여관 은미향(殷美香)",
+      "age": "38세",
+      "realm": "초절정",
+      "faction": "동창",
+      "camp": "황실",
+      "description": "내궁 궁녀들의 죄를 다스리던 궁정사(宮正司) 여관 출신으로, 내명부와 여인이 얽힌 사건을 맡으라는 명을 받고 동창에 파견되었다. 웃는 얼굴로 차를 권하며 상대의 자존심부터 하나씩 꺾는 것을 즐기고, 자백을 받아 내는 자리를 \"연회\"라고 부른다.",
+      "voice": "꿀처럼 달콤한 궁중 존대. 상대를 아이 달래듯 낮춰 부르며, 위협할수록 웃음이 섞인다",
+      "locationId": "capital",
+      "portrait": "assets/portraits/은미향.webp",
+      "hasPortrait": true,
+      "gender": "여",
+      "personality": "다정한 미소와 노래하듯 부드러운 말투 뒤에서 잔혹함을 연출처럼 즐기는 가학적인 심문관",
+      "portraitFraming": "upperbody"
+    },
+    {
+      "name": "전소문",
+      "title": "동창 소태감 전소문(田少文)",
+      "age": "34세",
+      "realm": "절정",
+      "faction": "동창",
+      "camp": "황실",
+      "description": "창독 윤청이 어린 시절 거두어 키운 양자 환관. 겉으로는 양부를 극진히 모시지만, 창독 자리를 물려받기 위해 동창 안에 자기 사람을 몰래 심고 있다.",
+      "voice": "가늘고 매끄러운 환관의 존대. 윗사람 앞에서는 지나칠 만큼 공손하다",
+      "locationId": "capital",
+      "portrait": "assets/portraits/전소문.webp",
+      "hasPortrait": true,
+      "gender": "남",
+      "personality": "공손하고 영리하지만 야심을 웃음 뒤에 감춘 젊은 환관",
+      "portraitFraming": "upperbody"
+    },
+    {
+      "name": "곽진후",
+      "title": "동창 이형백호 곽진후(郭振厚)",
+      "age": "39세",
+      "realm": "절정",
+      "faction": "동창",
+      "camp": "황실",
+      "description": "금의위에서 동창으로 파견된 심문 실무 무관. 장형천호 조무연 아래서 일하지만, 친정인 금의위에 동창의 움직임을 몰래 흘리는 이중의 충성을 지니고 있다.",
+      "voice": "딱딱하고 사무적인 하오체",
+      "locationId": "capital",
+      "portrait": "assets/portraits/곽진후.webp",
+      "hasPortrait": true,
+      "gender": "남",
+      "personality": "성실하고 말이 적지만 두 주인 사이에서 늘 줄타기를 하는 무관",
+      "portraitFraming": "upperbody"
+    },
+    {
+      "name": "마흑칠",
+      "title": "동창 당두 마흑칠(馬黑七)",
+      "age": "42세",
+      "realm": "일류",
+      "faction": "동창",
+      "camp": "황실",
+      "description": "낙양에 잠복한 흑우번자들을 이끄는 당두. 바위 같은 거구에 말이 거의 없으며, 은미향의 명이라면 무엇이든 따르는 그림자 같은 수하다. 천문옥첩 암시장의 거래를 감시한다.",
+      "voice": "몇 마디 짧은 반말. 은미향 앞에서만 존대한다",
+      "locationId": "luoyang",
+      "portrait": "assets/portraits/마흑칠.webp",
+      "hasPortrait": true,
+      "gender": "남",
+      "personality": "과묵하고 우직하며 은미향에게만 맹목적으로 복종하는 거한",
+      "portraitFraming": "upperbody"
+    },
+    {
+      "name": "하문록",
+      "title": "동창 사방서리 하문록(何文錄)",
+      "age": "29세",
+      "realm": "삼류",
+      "faction": "동창",
+      "camp": "황실",
+      "description": "동창의 밀고와 미행 기록을 정리하는 사방의 서리. 무공은 보잘것없지만, 장안의 누가 누구를 밀고했는지 모두 적어 둔 장부를 쥐고 있다.",
+      "voice": "말을 더듬다 숫자 이야기만 나오면 또박또박해지는 존대",
+      "locationId": "capital",
+      "portrait": "assets/portraits/하문록.webp",
+      "hasPortrait": true,
+      "gender": "남",
+      "personality": "소심하고 꼼꼼하지만 장부가 곧 목숨줄이라는 것을 아는 서리",
+      "portraitFraming": "upperbody"
+    },
+    {
+      "name": "엄극렴",
+      "title": "금의위 지휘동지 엄극렴(嚴克廉)",
+      "age": "52세",
+      "realm": "초절정",
+      "faction": "금의위",
+      "camp": "황실",
+      "description": "지휘사 육진강을 보좌하는 금의위 지휘동지. 노련한 실무가로 신망이 두텁지만, 동창 창독 윤청과 비밀리에 서신을 주고받는다는 의혹을 받고 있다.",
+      "voice": "느긋하고 무게 있는 하게체",
+      "locationId": "capital",
+      "portrait": "assets/portraits/엄극렴.webp",
+      "hasPortrait": true,
+      "gender": "남",
+      "personality": "온후한 얼굴로 모든 편에 보험을 들어 두는 노회한 무관",
+      "portraitFraming": "upperbody"
+    },
+    {
+      "name": "나서현",
+      "title": "금의위 남진무사 진무 나서현(羅瑞賢)",
+      "age": "37세",
+      "realm": "절정",
+      "faction": "금의위",
+      "camp": "황실",
+      "description": "금의위 내부의 기강과 군율을 감찰하는 남진무사의 진무. 동료의 비리도 장부에 올리기에 같은 금의위 안에서도 경계 대상이며, 북진무사 진홍옥과는 늘 팽팽하다.",
+      "voice": "차갑고 정확한 존대",
+      "locationId": "capital",
+      "portrait": "assets/portraits/나서현.webp",
+      "hasPortrait": true,
+      "gender": "여",
+      "personality": "원칙에 철저하고 감정을 드러내지 않는 감찰관",
+      "portraitFraming": "upperbody"
+    },
+    {
+      "name": "반우경",
+      "title": "금의위 조옥 백호 반우경(潘雨卿)",
+      "age": "45세",
+      "realm": "절정",
+      "faction": "금의위",
+      "camp": "황실",
+      "description": "황제의 명으로만 사람을 가두는 조옥(詔獄)을 지키는 백호. 십팔 년째 이름 없는 죄수 한 명을 맡고 있으며, 그 죄수가 누구인지는 묻지 않는다는 것이 그의 원칙이다.",
+      "voice": "낮고 건조한 하오체",
+      "locationId": "capital",
+      "portrait": "assets/portraits/반우경.webp",
+      "hasPortrait": true,
+      "gender": "남",
+      "personality": "말이 없고 규칙을 목숨처럼 지키지만 밤마다 죄수와 바둑을 두는 간수장",
+      "portraitFraming": "upperbody"
+    },
+    {
+      "name": "조백",
+      "title": "금의위 낙양 교위 조백(趙白)",
+      "age": "24세",
+      "realm": "이류",
+      "faction": "금의위",
+      "camp": "황실",
+      "description": "저잣거리에 떡장수로 섞여 사는 금의위 말단 교위. 소기 고연과 같은 해에 금의위에 들어온 동기로, 낙양의 소문을 모아 북경으로 올려 보낸다.",
+      "voice": "장사꾼 말투가 몸에 밴 싹싹한 존대",
+      "locationId": "luoyang",
+      "portrait": "assets/portraits/조백.webp",
+      "hasPortrait": true,
+      "gender": "남",
+      "personality": "붙임성 좋고 눈치 빠른 현장 무관",
+      "portraitFraming": "upperbody"
+    },
+    {
       "name": "미오",
       "title": "쿠노이치 미오",
       "gender": "여",
@@ -6276,6 +6420,142 @@
       "kind": "형제 같은 사이",
       "visibility": "public",
       "description": "소소락이 동생처럼 부리는 일결 거지. 낙양 골목의 지름길은 구석이 다 안다."
+    },
+    {
+      "source": "윤청",
+      "target": "은미향",
+      "kind": "창독·감찰여관",
+      "visibility": "public",
+      "description": "창독 윤청은 은미향의 솜씨를 쓰면서도, 그녀가 즐기는 것이 충성이 아니라 고통이라는 것을 알기에 늘 곁에 두고 지켜본다."
+    },
+    {
+      "source": "은미향",
+      "target": "조무연",
+      "kind": "경멸",
+      "visibility": "public",
+      "description": "약점과 계약으로 자백을 받는 조무연과 고통 자체를 즐기는 은미향. 같은 심문관이지만 서로의 방식을 경멸한다."
+    },
+    {
+      "source": "은미향",
+      "target": "마흑칠",
+      "kind": "주인·그림자",
+      "visibility": "public",
+      "description": "거구의 당두 마흑칠은 은미향의 명이라면 이유를 묻지 않는다. 그녀가 웃으며 손짓하면 그가 움직인다."
+    },
+    {
+      "source": "은미향",
+      "target": "주연녕",
+      "kind": "감시",
+      "visibility": "rumor",
+      "rumorHint": "공주 처소의 궁녀 한 명이 동창에 불려 간 뒤 돌아오지 않았다는 이야기가 궁 안에 돈다.",
+      "description": "은미향이 연화공주 처소의 궁녀들을 하나씩 불러 심문한다는 소문."
+    },
+    {
+      "source": "진홍옥",
+      "target": "은미향",
+      "kind": "혐오",
+      "visibility": "public",
+      "description": "금의위 진무 진홍옥이 동창에서 가장 혐오하는 인물. 같은 사건 현장에서 마주치면 공기가 얼어붙는다."
+    },
+    {
+      "source": "윤청",
+      "target": "전소문",
+      "kind": "양부·양자",
+      "visibility": "public",
+      "description": "창독 윤청과 그가 거둔 양자 환관. 겉으로는 극진한 부자지만 후계 자리를 두고 서로를 재고 있다."
+    },
+    {
+      "source": "전소문",
+      "target": "조무연",
+      "kind": "포섭",
+      "visibility": "rumor",
+      "rumorHint": "소태감이 장형천호에게 귀한 차를 자주 보낸다는 이야기가 있다.",
+      "description": "전소문이 후계 다툼에 대비해 장형천호 조무연을 자기편으로 끌어들이려 한다는 의혹."
+    },
+    {
+      "source": "조무연",
+      "target": "곽진후",
+      "kind": "장형·이형",
+      "visibility": "public",
+      "description": "동창의 심문을 나눠 맡는 장형천호와 이형백호."
+    },
+    {
+      "source": "곽진후",
+      "target": "육진강",
+      "kind": "이중 충성",
+      "visibility": "secret",
+      "description": "곽진후는 동창에 파견된 뒤에도 친정인 금의위 지휘사 육진강에게 동창의 움직임을 몰래 보고한다."
+    },
+    {
+      "source": "마흑칠",
+      "target": "한소",
+      "kind": "당두·번자",
+      "visibility": "public",
+      "description": "낙양 흑우번자들의 반장 마흑칠과 그 아래서 미행을 맡는 한소."
+    },
+    {
+      "source": "마흑칠",
+      "target": "한채운",
+      "kind": "골목 충돌",
+      "visibility": "public",
+      "description": "낙양 골목에서 육선문 포두 한채운과 동창 당두 마흑칠이 같은 범인을 두고 자주 부딪친다."
+    },
+    {
+      "source": "윤청",
+      "target": "하문록",
+      "kind": "창독·서리",
+      "visibility": "public",
+      "description": "창독이 가장 아끼는 것은 칼이 아니라 하문록이 쥔 밀고 장부다."
+    },
+    {
+      "source": "하문록",
+      "target": "노백추",
+      "kind": "장부 유출",
+      "visibility": "secret",
+      "description": "하문록은 목숨을 지킬 보험으로 밀고 장부의 일부를 개방 전공장로 노백추에게 몰래 넘겨 왔다."
+    },
+    {
+      "source": "육진강",
+      "target": "엄극렴",
+      "kind": "지휘사·지휘동지",
+      "visibility": "public",
+      "description": "금의위를 함께 이끄는 지휘사와 노련한 지휘동지."
+    },
+    {
+      "source": "엄극렴",
+      "target": "윤청",
+      "kind": "내통 의혹",
+      "visibility": "rumor",
+      "rumorHint": "엄극렴의 하인이 동창 아문 뒷문을 드나드는 것을 보았다는 말이 있다.",
+      "description": "금의위 지휘동지가 동창 창독과 몰래 서신을 주고받는다는 의혹."
+    },
+    {
+      "source": "나서현",
+      "target": "진홍옥",
+      "kind": "남북 진무",
+      "visibility": "public",
+      "description": "내부 감찰의 남진무사와 첩보·체포의 북진무사. 서로의 장부를 들여다보는 팽팽한 사이다."
+    },
+    {
+      "source": "육진강",
+      "target": "반우경",
+      "kind": "비밀 죄수",
+      "visibility": "secret",
+      "description": "조옥의 이름 없는 죄수는 백야곡에서 살아 돌아온 호송병이다. 이 사실은 지휘사 육진강과 백호 반우경만 안다."
+    },
+    {
+      "source": "고연",
+      "target": "조백",
+      "kind": "동기",
+      "visibility": "public",
+      "description": "같은 해 금의위에 들어온 소기 고연과 낙양 교위 조백. 계급은 갈렸지만 여전히 말을 놓는 사이다."
+    },
+    {
+      "source": "조백",
+      "target": "장삼석",
+      "kind": "저잣거리 친구",
+      "visibility": "public",
+      "description": "떡장수로 위장한 금의위 교위와 육선문 신참 포쾌. 서로의 정체를 알면서도 저잣거리 소문을 나눈다."
     },
     {
       "source": "미오",
