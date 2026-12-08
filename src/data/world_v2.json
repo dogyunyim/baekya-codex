@@ -4348,7 +4348,7 @@
       "voice": "부드럽고 예를 갖춘 상인의 존대",
       "locationId": "anhui",
       "portrait": "assets/portraits/왕계훈.webp",
-      "hasPortrait": false,
+      "hasPortrait": true,
       "gender": "남",
       "personality": "온화한 미소 뒤에서 모든 것을 이익과 손해로 저울질하는 거상",
       "portraitFraming": "upperbody"
@@ -4622,7 +4622,7 @@
       "voice": "낮고 차분하며 감정을 절제한 존댓말",
       "locationId": "eastsea",
       "portrait": "assets/portraits/미오.webp",
-      "hasPortrait": false,
+      "hasPortrait": true,
       "portraitFraming": "upperbody"
     }
   ],
