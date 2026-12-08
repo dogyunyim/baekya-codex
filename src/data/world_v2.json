@@ -4092,7 +4092,7 @@
       "voice": "짧고 투박한 무관 말투. 아랫사람에게는 하게체, 윗사람에게는 군더더기 없는 존대",
       "locationId": "haedong",
       "portrait": "assets/portraits/박무겸.webp",
-      "hasPortrait": false,
+      "hasPortrait": true,
       "gender": "남",
       "personality": "말수가 적고 고집스럽지만 등 뒤를 맡긴 사람은 끝까지 지키는 무관",
       "portraitFraming": "upperbody"
@@ -4108,7 +4108,7 @@
       "voice": "정확하고 공손한 존대. 관화 단어를 그대로 옮겨 말하는 버릇이 있다",
       "locationId": "haedong",
       "portrait": "assets/portraits/윤해원.webp",
-      "hasPortrait": false,
+      "hasPortrait": true,
       "gender": "여",
       "personality": "상대의 말끝 하나도 흘려듣지 않는 꼼꼼하고 침착한 기록자",
       "portraitFraming": "upperbody"
@@ -4124,7 +4124,7 @@
       "voice": "느릿하고 낮은 승려의 존대. 화가 날수록 말이 더 짧아진다",
       "locationId": "haedong",
       "portrait": "assets/portraits/설봉.webp",
-      "hasPortrait": false,
+      "hasPortrait": true,
       "gender": "남",
       "personality": "온화한 얼굴 뒤에 약탈자에게는 한 치도 물러서지 않는 단단함을 지닌 승려",
       "portraitFraming": "upperbody"
@@ -4140,7 +4140,7 @@
       "voice": "제주 바닷가 사투리가 옅게 섞인 시원한 반말과 존대",
       "locationId": "haedong",
       "portrait": "assets/portraits/강여진.webp",
-      "hasPortrait": false,
+      "hasPortrait": true,
       "gender": "여",
       "personality": "바다 앞에서는 겁이 없고 뭍에서는 낯을 가리는 솔직한 성격",
       "portraitFraming": "upperbody"
@@ -4156,7 +4156,7 @@
       "voice": "한문 투가 섞인 느긋하고 정중한 하오체",
       "locationId": "eastsea",
       "portrait": "assets/portraits/겐슈.webp",
-      "hasPortrait": false,
+      "hasPortrait": true,
       "gender": "남",
       "personality": "웃음 띤 얼굴로 상대의 속셈을 끝까지 계산하는 노련한 외교승",
       "portraitFraming": "upperbody"
@@ -4172,7 +4172,7 @@
       "voice": "서툰 중원 말을 또박또박 끊어 쓰는 공손한 말투",
       "locationId": "eastsea",
       "portrait": "assets/portraits/시마 고헤이.webp",
-      "hasPortrait": false,
+      "hasPortrait": true,
       "gender": "남",
       "personality": "승부 앞에서는 순수하게 기뻐하고 패배도 기록으로 남기는 집요한 검객",
       "portraitFraming": "upperbody"
@@ -4188,7 +4188,7 @@
       "voice": "상인답게 상냥하지만 값을 매길 때는 단호한 존대",
       "locationId": "eastsea",
       "portrait": "assets/portraits/오노데라 사요.webp",
-      "hasPortrait": false,
+      "hasPortrait": true,
       "gender": "여",
       "personality": "셈이 빠르고 대담하지만 손해 보는 거래도 사람을 위해서라면 감수하는 상인",
       "portraitFraming": "upperbody"
@@ -4204,7 +4204,7 @@
       "voice": "들뜬 반말. 윗사람 앞에서는 급히 존대로 바꾼다",
       "locationId": "eastsea",
       "portrait": "assets/portraits/진파치.webp",
-      "hasPortrait": false,
+      "hasPortrait": true,
       "gender": "남",
       "personality": "호기심 많고 말이 많지만 동료를 버리지 못하는 젊은 시노비",
       "portraitFraming": "upperbody"
@@ -4220,7 +4220,7 @@
       "voice": "절강 사투리가 섞인 거칠고 시원한 반말",
       "locationId": "namhae",
       "portrait": "assets/portraits/진구해.webp",
-      "hasPortrait": false,
+      "hasPortrait": true,
       "gender": "남",
       "personality": "배신당한 상인의 원한과 바다의 왕이 되려는 야망을 함께 품은 냉혹한 두목",
       "portraitFraming": "upperbody"
@@ -4236,7 +4236,7 @@
       "voice": "짧고 딱딱한 하오체",
       "locationId": "namhae",
       "portrait": "assets/portraits/구로다 마사키.webp",
-      "hasPortrait": false,
+      "hasPortrait": true,
       "gender": "남",
       "personality": "말없이 명령을 수행하지만 무사의 체면만은 버리지 못한 낭인",
       "portraitFraming": "upperbody"
@@ -4252,7 +4252,7 @@
       "voice": "복건 사투리가 섞인 빠른 존대",
       "locationId": "namhae",
       "portrait": "assets/portraits/양초옥.webp",
-      "hasPortrait": false,
+      "hasPortrait": true,
       "gender": "여",
       "personality": "바다와 사람의 목숨을 함께 계산하는 현실적인 항해사",
       "portraitFraming": "upperbody"
@@ -4268,7 +4268,7 @@
       "voice": "군대 말투가 남은 투박한 하게체",
       "locationId": "namhae",
       "portrait": "assets/portraits/탁노삼.webp",
-      "hasPortrait": false,
+      "hasPortrait": true,
       "gender": "남",
       "personality": "화약 냄새와 술을 좋아하는 투덜이지만 젊은 선원들을 아끼는 노인",
       "portraitFraming": "upperbody"
@@ -4284,7 +4284,7 @@
       "voice": "점잖지만 심문할 때는 낮게 깔리는 관리의 하오체",
       "locationId": "luoyang",
       "portrait": "assets/portraits/석도형.webp",
-      "hasPortrait": false,
+      "hasPortrait": true,
       "gender": "남",
       "personality": "관복을 입었지만 권세보다 사건의 진상에 매달리는 우직한 포두",
       "portraitFraming": "upperbody"
@@ -4300,7 +4300,7 @@
       "voice": "건조하고 빠른 존대. 범인에게는 반말로 바뀐다",
       "locationId": "luoyang",
       "portrait": "assets/portraits/한채운.webp",
-      "hasPortrait": false,
+      "hasPortrait": true,
       "gender": "여",
       "personality": "빈틈없고 냉정하지만 억울한 사람 앞에서는 오래 머무는 포두",
       "portraitFraming": "upperbody"
@@ -4316,7 +4316,7 @@
       "voice": "낙양 서민 말투의 싹싹한 존대",
       "locationId": "luoyang",
       "portrait": "assets/portraits/장삼석.webp",
-      "hasPortrait": false,
+      "hasPortrait": true,
       "gender": "남",
       "personality": "넉살 좋고 겁도 많지만 정의감은 누구보다 큰 신참",
       "portraitFraming": "upperbody"
@@ -4332,7 +4332,7 @@
       "voice": "느릿하고 퉁명스러운 하게체",
       "locationId": "luoyang",
       "portrait": "assets/portraits/구노인.webp",
-      "hasPortrait": false,
+      "hasPortrait": true,
       "gender": "남",
       "personality": "죽은 사람에게는 다정하고 산 사람에게는 퉁명스러운 노인",
       "portraitFraming": "upperbody"
@@ -4364,7 +4364,7 @@
       "voice": "또박또박 끊어 말하는 깐깐한 존대",
       "locationId": "anhui",
       "portrait": "assets/portraits/정소란.webp",
-      "hasPortrait": false,
+      "hasPortrait": true,
       "gender": "여",
       "personality": "숫자 앞에서는 한 푼도 물러서지 않지만 약속은 반드시 지키는 장궤",
       "portraitFraming": "upperbody"
@@ -4380,7 +4380,7 @@
       "voice": "짧고 무뚝뚝한 하오체",
       "locationId": "anhui",
       "portrait": "assets/portraits/방철.webp",
-      "hasPortrait": false,
+      "hasPortrait": true,
       "gender": "남",
       "personality": "과묵하고 계산적이지만 맡은 짐은 목숨 걸고 지키는 무사",
       "portraitFraming": "upperbody"
@@ -4396,7 +4396,7 @@
       "voice": "느리고 차가운 하게체",
       "locationId": "northsea",
       "portrait": "assets/portraits/설오.webp",
-      "hasPortrait": false,
+      "hasPortrait": true,
       "gender": "남",
       "personality": "말수가 적고 숫자로만 경고하는 고집스러운 원로",
       "portraitFraming": "upperbody"
@@ -4412,7 +4412,7 @@
       "voice": "북방 억양이 옅게 남은 밝은 존대",
       "locationId": "northsea",
       "portrait": "assets/portraits/소빙.webp",
-      "hasPortrait": false,
+      "hasPortrait": true,
       "gender": "여",
       "personality": "호기심 많고 해맑지만 눈보라 앞에서는 누구보다 침착한 길잡이",
       "portraitFraming": "upperbody"
@@ -4428,7 +4428,7 @@
       "voice": "투박한 북방 말투의 하게체",
       "locationId": "changbai",
       "portrait": "assets/portraits/최득산.webp",
-      "hasPortrait": false,
+      "hasPortrait": true,
       "gender": "남",
       "personality": "산에 대한 경외심이 깊고 말보다 발이 먼저 나가는 우직한 사내",
       "portraitFraming": "upperbody"
@@ -4444,7 +4444,7 @@
       "voice": "능청스러운 거지 말투의 반말",
       "locationId": "luoyang",
       "portrait": "assets/portraits/두칠.webp",
-      "hasPortrait": false,
+      "hasPortrait": true,
       "gender": "남",
       "personality": "잔소리가 많지만 분타 아이들을 자식처럼 챙기는 분타주",
       "portraitFraming": "upperbody"
@@ -4460,9 +4460,25 @@
       "voice": "거침없는 낙양 골목 반말",
       "locationId": "luoyang",
       "portrait": "assets/portraits/구석.webp",
-      "hasPortrait": false,
+      "hasPortrait": true,
       "gender": "남",
       "personality": "눈치 빠르고 배고픔에 약하지만 의리 하나는 단단한 막둥이 거지",
+      "portraitFraming": "upperbody"
+    },
+    {
+      "name": "미오",
+      "title": "쿠노이치 미오",
+      "gender": "여",
+      "age": "22세",
+      "realm": "절정",
+      "faction": "동영 무림",
+      "camp": "새외",
+      "personality": "그림자처럼 조용히 스며들어 표적의 빈틈을 찌르는 냉철한 쿠노이치",
+      "description": "동영 무림 시노비 두령 아야메의 직속 쿠노이치. 변장과 잠입, 단검과 수리검술에 능해 중원 항구와 객잔을 오가며 비밀 첩보를 수집한다.",
+      "voice": "낮고 차분하며 감정을 절제한 존댓말",
+      "locationId": "eastsea",
+      "portrait": "assets/portraits/미오.webp",
+      "hasPortrait": false,
       "portraitFraming": "upperbody"
     }
   ],
@@ -6260,6 +6276,13 @@
       "kind": "형제 같은 사이",
       "visibility": "public",
       "description": "소소락이 동생처럼 부리는 일결 거지. 낙양 골목의 지름길은 구석이 다 안다."
+    },
+    {
+      "source": "미오",
+      "target": "아야메",
+      "kind": "두령·직속 쿠노이치",
+      "visibility": "public",
+      "description": "시노비 두령 아야메의 신뢰를 받는 정예 쿠노이치 미오. 진파치와 함께 중원·항구 첩보를 맡는다."
     }
   ],
   "backgrounds": {
