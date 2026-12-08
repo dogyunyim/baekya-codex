@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-08 고증 수정판 v3.2 (222명 · 명대 직함·무공 명칭 정비)",
+  "version": "2026-12-08 v3.3 (246명 · 60개 세력 · 해동·동영·팔번선단·육선문·휘주상방 보강)",
   "locations": [
     {
       "id": "luoyang",
@@ -511,6 +511,21 @@
       "name": "무소속",
       "camp": "중립",
       "locationId": "luoyang"
+    },
+    {
+      "name": "팔번선단",
+      "camp": "사파",
+      "locationId": "namhae"
+    },
+    {
+      "name": "육선문",
+      "camp": "황실",
+      "locationId": "luoyang"
+    },
+    {
+      "name": "휘주상방",
+      "camp": "중립",
+      "locationId": "anhui"
     }
   ],
   "characters": [
@@ -4065,6 +4080,390 @@
       "portrait": "assets/portraits/설아란.webp",
       "hasPortrait": true,
       "portraitFraming": "upperbody"
+    },
+    {
+      "name": "박무겸",
+      "title": "착호갑사 대장 박무겸(朴武謙)",
+      "age": "41세",
+      "realm": "초절정",
+      "faction": "해동 무림",
+      "camp": "새외",
+      "description": "범을 잡는 조선 착호갑사를 이끌던 무관. 창과 활로 맹수를 몰아 잡는 몰이 전술의 대가로, 지금은 선도 종사 문하진의 청으로 해안 산성 수비를 맡고 있다.",
+      "voice": "짧고 투박한 무관 말투. 아랫사람에게는 하게체, 윗사람에게는 군더더기 없는 존대",
+      "locationId": "haedong",
+      "portrait": "assets/portraits/박무겸.webp",
+      "hasPortrait": false,
+      "gender": "남",
+      "personality": "말수가 적고 고집스럽지만 등 뒤를 맡긴 사람은 끝까지 지키는 무관",
+      "portraitFraming": "upperbody"
+    },
+    {
+      "name": "윤해원",
+      "title": "사역원 역관 윤해원(尹海媛)",
+      "age": "28세",
+      "realm": "이류",
+      "faction": "해동 무림",
+      "camp": "새외",
+      "description": "명나라 말과 왜어에 모두 능한 사역원 역관. 사절단장 서라은의 통역을 맡으며, 협상 자리에서 말보다 침묵이 길어질 때 오가는 진짜 거래를 따로 기록해 둔다.",
+      "voice": "정확하고 공손한 존대. 관화 단어를 그대로 옮겨 말하는 버릇이 있다",
+      "locationId": "haedong",
+      "portrait": "assets/portraits/윤해원.webp",
+      "hasPortrait": false,
+      "gender": "여",
+      "personality": "상대의 말끝 하나도 흘려듣지 않는 꼼꼼하고 침착한 기록자",
+      "portraitFraming": "upperbody"
+    },
+    {
+      "name": "설봉",
+      "title": "묘향산 무승 설봉(雪峰)",
+      "age": "46세",
+      "realm": "절정",
+      "faction": "해동 무림",
+      "camp": "새외",
+      "description": "해동 산사를 지키는 무승. 곤봉과 선정으로 산문을 지키며, 왜구가 해안 사찰을 약탈할 때마다 승도들을 이끌고 바닷가로 내려갔다.",
+      "voice": "느릿하고 낮은 승려의 존대. 화가 날수록 말이 더 짧아진다",
+      "locationId": "haedong",
+      "portrait": "assets/portraits/설봉.webp",
+      "hasPortrait": false,
+      "gender": "남",
+      "personality": "온화한 얼굴 뒤에 약탈자에게는 한 치도 물러서지 않는 단단함을 지닌 승려",
+      "portraitFraming": "upperbody"
+    },
+    {
+      "name": "강여진",
+      "title": "해운상단 잠수꾼 강여진(姜麗珍)",
+      "age": "23세",
+      "realm": "일류",
+      "faction": "해동 무림",
+      "camp": "새외",
+      "description": "제주 바다에서 물질로 자란 해운상단의 잠수꾼. 숨을 오래 참는 내공으로 배 밑에 숨어들어 적선의 닻줄과 키를 끊어 놓는다.",
+      "voice": "제주 바닷가 사투리가 옅게 섞인 시원한 반말과 존대",
+      "locationId": "haedong",
+      "portrait": "assets/portraits/강여진.webp",
+      "hasPortrait": false,
+      "gender": "여",
+      "personality": "바다 앞에서는 겁이 없고 뭍에서는 낯을 가리는 솔직한 성격",
+      "portraitFraming": "upperbody"
+    },
+    {
+      "name": "겐슈",
+      "title": "오산 선승 겐슈(玄周)",
+      "age": "58세",
+      "realm": "절정",
+      "faction": "동영 무림",
+      "camp": "새외",
+      "description": "교토 오산의 선승으로, 막부의 감합 무역 사절을 맡아 명나라를 오간다. 시문과 붓으로 협상하지만, 지팡이 속 장도를 뽑는 일이 드물수록 더 무섭다는 평을 듣는다.",
+      "voice": "한문 투가 섞인 느긋하고 정중한 하오체",
+      "locationId": "eastsea",
+      "portrait": "assets/portraits/겐슈.webp",
+      "hasPortrait": false,
+      "gender": "남",
+      "personality": "웃음 띤 얼굴로 상대의 속셈을 끝까지 계산하는 노련한 외교승",
+      "portraitFraming": "upperbody"
+    },
+    {
+      "name": "시마 고헤이",
+      "title": "유파 개조를 꿈꾸는 무사 시마 고헤이(島孝平)",
+      "age": "31세",
+      "realm": "절정",
+      "faction": "동영 무림",
+      "camp": "새외",
+      "description": "자기 검술 유파를 세우려 중원 고수들과의 진검 승부를 찾아다니는 무사. 이긴 상대의 초식을 두루마리에 그려 남기는 버릇이 있다.",
+      "voice": "서툰 중원 말을 또박또박 끊어 쓰는 공손한 말투",
+      "locationId": "eastsea",
+      "portrait": "assets/portraits/시마 고헤이.webp",
+      "hasPortrait": false,
+      "gender": "남",
+      "personality": "승부 앞에서는 순수하게 기뻐하고 패배도 기록으로 남기는 집요한 검객",
+      "portraitFraming": "upperbody"
+    },
+    {
+      "name": "오노데라 사요",
+      "title": "사카이 무역상 오노데라 사요(小野寺小夜)",
+      "age": "29세",
+      "realm": "이류",
+      "faction": "동영 무림",
+      "camp": "새외",
+      "description": "사카이 항 무역상 집안의 딸. 비단과 유황을 사고팔며, 아야메의 시노비들에게 몰래 배와 은신처를 내준다.",
+      "voice": "상인답게 상냥하지만 값을 매길 때는 단호한 존대",
+      "locationId": "eastsea",
+      "portrait": "assets/portraits/오노데라 사요.webp",
+      "hasPortrait": false,
+      "gender": "여",
+      "personality": "셈이 빠르고 대담하지만 손해 보는 거래도 사람을 위해서라면 감수하는 상인",
+      "portraitFraming": "upperbody"
+    },
+    {
+      "name": "진파치",
+      "title": "하급 시노비 진파치(甚八)",
+      "age": "19세",
+      "realm": "이류",
+      "faction": "동영 무림",
+      "camp": "새외",
+      "description": "아야메 아래에서 갓 일을 배우는 하급 시노비. 길잡이와 연락을 맡지만 솜씨보다 말이 앞서 자주 혼이 난다.",
+      "voice": "들뜬 반말. 윗사람 앞에서는 급히 존대로 바꾼다",
+      "locationId": "eastsea",
+      "portrait": "assets/portraits/진파치.webp",
+      "hasPortrait": false,
+      "gender": "남",
+      "personality": "호기심 많고 말이 많지만 동료를 버리지 못하는 젊은 시노비",
+      "portraitFraming": "upperbody"
+    },
+    {
+      "name": "진구해",
+      "title": "팔번선단 대두목 진구해(陳九海)",
+      "age": "44세",
+      "realm": "초절정",
+      "faction": "팔번선단",
+      "camp": "사파",
+      "description": "절강의 밀무역상이 해금령에 밀려 왜구의 우두머리가 되었다. 동영 낭인과 중원 탈주병을 한 깃발 아래 묶어 남해 해로와 해안 고을을 노린다.",
+      "voice": "절강 사투리가 섞인 거칠고 시원한 반말",
+      "locationId": "namhae",
+      "portrait": "assets/portraits/진구해.webp",
+      "hasPortrait": false,
+      "gender": "남",
+      "personality": "배신당한 상인의 원한과 바다의 왕이 되려는 야망을 함께 품은 냉혹한 두목",
+      "portraitFraming": "upperbody"
+    },
+    {
+      "name": "구로다 마사키",
+      "title": "팔번선단 부두목 구로다 마사키(黑田正樹)",
+      "age": "36세",
+      "realm": "절정",
+      "faction": "팔번선단",
+      "camp": "사파",
+      "description": "몰락한 무가 출신 낭인. 진구해와는 이익으로 묶여 있을 뿐이며, 같은 동영 출신 무인을 만나면 칼끝이 흔들린다.",
+      "voice": "짧고 딱딱한 하오체",
+      "locationId": "namhae",
+      "portrait": "assets/portraits/구로다 마사키.webp",
+      "hasPortrait": false,
+      "gender": "남",
+      "personality": "말없이 명령을 수행하지만 무사의 체면만은 버리지 못한 낭인",
+      "portraitFraming": "upperbody"
+    },
+    {
+      "name": "양초옥",
+      "title": "팔번선단 항해사 양초옥(楊楚玉)",
+      "age": "30세",
+      "realm": "일류",
+      "faction": "팔번선단",
+      "camp": "사파",
+      "description": "복건 어촌 출신 항해사. 별과 해류를 읽어 선단을 숨기며, 약탈보다 밀무역으로 사람을 덜 죽이자고 두목을 설득한다.",
+      "voice": "복건 사투리가 섞인 빠른 존대",
+      "locationId": "namhae",
+      "portrait": "assets/portraits/양초옥.webp",
+      "hasPortrait": false,
+      "gender": "여",
+      "personality": "바다와 사람의 목숨을 함께 계산하는 현실적인 항해사",
+      "portraitFraming": "upperbody"
+    },
+    {
+      "name": "탁노삼",
+      "title": "팔번선단 화포장 탁노삼(卓老三)",
+      "age": "50세",
+      "realm": "일류",
+      "faction": "팔번선단",
+      "camp": "사파",
+      "description": "불랑기포를 다루는 늙은 화포장. 원래 명나라 수군의 화약고지기였으나 상관의 횡령을 뒤집어쓰고 달아나 금의위 수배 명단에 올라 있다.",
+      "voice": "군대 말투가 남은 투박한 하게체",
+      "locationId": "namhae",
+      "portrait": "assets/portraits/탁노삼.webp",
+      "hasPortrait": false,
+      "gender": "남",
+      "personality": "화약 냄새와 술을 좋아하는 투덜이지만 젊은 선원들을 아끼는 노인",
+      "portraitFraming": "upperbody"
+    },
+    {
+      "name": "석도형",
+      "title": "육선문 낙양 총포두 석도형(石道衡)",
+      "age": "48세",
+      "realm": "초절정",
+      "faction": "육선문",
+      "camp": "황실",
+      "description": "형부 육선문 낙양 분청을 맡은 총포두. 금의위와 동창이 사건을 가로채 갈 때마다 백성 쪽 사건 장부만은 끝까지 지켜 낸다.",
+      "voice": "점잖지만 심문할 때는 낮게 깔리는 관리의 하오체",
+      "locationId": "luoyang",
+      "portrait": "assets/portraits/석도형.webp",
+      "hasPortrait": false,
+      "gender": "남",
+      "personality": "관복을 입었지만 권세보다 사건의 진상에 매달리는 우직한 포두",
+      "portraitFraming": "upperbody"
+    },
+    {
+      "name": "한채운",
+      "title": "육선문 포두 한채운(韓彩雲)",
+      "age": "31세",
+      "realm": "절정",
+      "faction": "육선문",
+      "camp": "황실",
+      "description": "쇠사슬 포승과 철척을 쓰는 낙양 육선문의 포두. 하오문과 거래는 하되 빚은 지지 않는다는 원칙을 지킨다.",
+      "voice": "건조하고 빠른 존대. 범인에게는 반말로 바뀐다",
+      "locationId": "luoyang",
+      "portrait": "assets/portraits/한채운.webp",
+      "hasPortrait": false,
+      "gender": "여",
+      "personality": "빈틈없고 냉정하지만 억울한 사람 앞에서는 오래 머무는 포두",
+      "portraitFraming": "upperbody"
+    },
+    {
+      "name": "장삼석",
+      "title": "육선문 신참 포쾌 장삼석(張三石)",
+      "age": "22세",
+      "realm": "삼류",
+      "faction": "육선문",
+      "camp": "황실",
+      "description": "낙양 골목마다 아는 얼굴이 있는 신참 포쾌. 무공은 보잘것없지만 사람의 거짓말을 귀신같이 알아듣는다.",
+      "voice": "낙양 서민 말투의 싹싹한 존대",
+      "locationId": "luoyang",
+      "portrait": "assets/portraits/장삼석.webp",
+      "hasPortrait": false,
+      "gender": "남",
+      "personality": "넉살 좋고 겁도 많지만 정의감은 누구보다 큰 신참",
+      "portraitFraming": "upperbody"
+    },
+    {
+      "name": "구노인",
+      "title": "낙양 관아 오작 구노인(瞿老人)",
+      "age": "63세",
+      "realm": "무공 없음",
+      "faction": "육선문",
+      "camp": "황실",
+      "description": "낙양 관아의 늙은 오작. 시신의 손톱과 혀만 보고도 독의 종류를 짚어 내어, 무림맹 검험관 당서율이 몰래 찾아와 묻곤 한다.",
+      "voice": "느릿하고 퉁명스러운 하게체",
+      "locationId": "luoyang",
+      "portrait": "assets/portraits/구노인.webp",
+      "hasPortrait": false,
+      "gender": "남",
+      "personality": "죽은 사람에게는 다정하고 산 사람에게는 퉁명스러운 노인",
+      "portraitFraming": "upperbody"
+    },
+    {
+      "name": "왕계훈",
+      "title": "휘주상방 대행수 왕계훈(汪啓勳)",
+      "age": "55세",
+      "realm": "무공 없음",
+      "faction": "휘주상방",
+      "camp": "중립",
+      "description": "소금과 차 무역으로 강남 상권을 쥔 휘주상방의 대행수. 무림의 싸움도 장부의 숫자로 계산해 어느 쪽에 돈을 댈지 정한다.",
+      "voice": "부드럽고 예를 갖춘 상인의 존대",
+      "locationId": "anhui",
+      "portrait": "assets/portraits/왕계훈.webp",
+      "hasPortrait": false,
+      "gender": "남",
+      "personality": "온화한 미소 뒤에서 모든 것을 이익과 손해로 저울질하는 거상",
+      "portraitFraming": "upperbody"
+    },
+    {
+      "name": "정소란",
+      "title": "휘주상방 장궤 정소란(程素蘭)",
+      "age": "33세",
+      "realm": "삼류",
+      "faction": "휘주상방",
+      "camp": "중립",
+      "description": "상방의 은자와 어음을 관리하는 장궤. 천하표국 대장궤 금소영과 운임과 보상을 두고 매번 날카롭게 흥정한다.",
+      "voice": "또박또박 끊어 말하는 깐깐한 존대",
+      "locationId": "anhui",
+      "portrait": "assets/portraits/정소란.webp",
+      "hasPortrait": false,
+      "gender": "여",
+      "personality": "숫자 앞에서는 한 푼도 물러서지 않지만 약속은 반드시 지키는 장궤",
+      "portraitFraming": "upperbody"
+    },
+    {
+      "name": "방철",
+      "title": "휘주상방 호위무사장 방철(方鐵)",
+      "age": "38세",
+      "realm": "일류",
+      "faction": "휘주상방",
+      "camp": "중립",
+      "description": "상방의 은자 수레를 지키는 호위무사장. 천하표국에서 쫓겨난 뒤 휘주 상인에게 거둬져, 의리보다 계약을 믿게 되었다.",
+      "voice": "짧고 무뚝뚝한 하오체",
+      "locationId": "anhui",
+      "portrait": "assets/portraits/방철.webp",
+      "hasPortrait": false,
+      "gender": "남",
+      "personality": "과묵하고 계산적이지만 맡은 짐은 목숨 걸고 지키는 무사",
+      "portraitFraming": "upperbody"
+    },
+    {
+      "name": "설오",
+      "title": "북해빙궁 빙고장로 설오(雪烏)",
+      "age": "64세",
+      "realm": "초절정",
+      "faction": "북해빙궁",
+      "camp": "새외",
+      "description": "북해빙궁의 늙은 빙고 장로. 녹아 가는 빙하의 두께를 해마다 재어 기록하고, 그 숫자를 궁주 설무령에게만 보고한다.",
+      "voice": "느리고 차가운 하게체",
+      "locationId": "northsea",
+      "portrait": "assets/portraits/설오.webp",
+      "hasPortrait": false,
+      "gender": "남",
+      "personality": "말수가 적고 숫자로만 경고하는 고집스러운 원로",
+      "portraitFraming": "upperbody"
+    },
+    {
+      "name": "소빙",
+      "title": "북해빙궁 견습 무녀 소빙(素氷)",
+      "age": "18세",
+      "realm": "이류",
+      "faction": "북해빙궁",
+      "camp": "새외",
+      "description": "빙궁에서 자란 견습 무녀. 중원을 처음 보아 무엇이든 신기해하지만, 설원 길잡이로는 누구보다 정확하다.",
+      "voice": "북방 억양이 옅게 남은 밝은 존대",
+      "locationId": "northsea",
+      "portrait": "assets/portraits/소빙.webp",
+      "hasPortrait": false,
+      "gender": "여",
+      "personality": "호기심 많고 해맑지만 눈보라 앞에서는 누구보다 침착한 길잡이",
+      "portraitFraming": "upperbody"
+    },
+    {
+      "name": "최득산",
+      "title": "장백파 심마니 제자 최득산(崔得山)",
+      "age": "34세",
+      "realm": "일류",
+      "faction": "장백파",
+      "camp": "새외",
+      "description": "장백산 산삼을 캐던 심마니 출신 제자. 산의 금기를 지키지 않는 외지인을 가장 먼저 알아채고 쫓아낸다.",
+      "voice": "투박한 북방 말투의 하게체",
+      "locationId": "changbai",
+      "portrait": "assets/portraits/최득산.webp",
+      "hasPortrait": false,
+      "gender": "남",
+      "personality": "산에 대한 경외심이 깊고 말보다 발이 먼저 나가는 우직한 사내",
+      "portraitFraming": "upperbody"
+    },
+    {
+      "name": "두칠",
+      "title": "개방 낙양 분타주 두칠(杜七)",
+      "age": "45세",
+      "realm": "절정",
+      "faction": "개방",
+      "camp": "정파",
+      "description": "낙양 분타를 맡은 칠결 거지. 소소락이 주워 온 옥첩 소문이 퍼진 뒤 분타 거지들의 입단속을 하느라 머리가 하얗게 셌다.",
+      "voice": "능청스러운 거지 말투의 반말",
+      "locationId": "luoyang",
+      "portrait": "assets/portraits/두칠.webp",
+      "hasPortrait": false,
+      "gender": "남",
+      "personality": "잔소리가 많지만 분타 아이들을 자식처럼 챙기는 분타주",
+      "portraitFraming": "upperbody"
+    },
+    {
+      "name": "구석",
+      "title": "개방 일결제자 구석(狗石)",
+      "age": "18세",
+      "realm": "삼류",
+      "faction": "개방",
+      "camp": "정파",
+      "description": "분타 심부름을 하는 일결 거지. 낙양 골목의 지름길을 모두 외우고 있어 소소락의 손발 노릇을 한다.",
+      "voice": "거침없는 낙양 골목 반말",
+      "locationId": "luoyang",
+      "portrait": "assets/portraits/구석.webp",
+      "hasPortrait": false,
+      "gender": "남",
+      "personality": "눈치 빠르고 배고픔에 약하지만 의리 하나는 단단한 막둥이 거지",
+      "portraitFraming": "upperbody"
     }
   ],
   "relations": [
@@ -5598,6 +5997,269 @@
       "kind": "사제·첩보 후계",
       "visibility": "public",
       "description": "마군사 사마청란이 직접 발탁해 키우는 차세대 첩보·외교 유망주 설아란."
+    },
+    {
+      "source": "박무겸",
+      "target": "고한결",
+      "kind": "사냥 동지",
+      "visibility": "public",
+      "description": "장백산 범 사냥길에서 생사를 함께한 사이. 해동과 장백 사이 길을 서로에게 터 준다."
+    },
+    {
+      "source": "문하진",
+      "target": "박무겸",
+      "kind": "종사·수비장",
+      "visibility": "public",
+      "description": "선도 종사 문하진이 해안 산성 수비를 맡긴 무관. 문하진의 몇 안 되는 무력 기둥이다."
+    },
+    {
+      "source": "서라은",
+      "target": "윤해원",
+      "kind": "사절단장·역관",
+      "visibility": "public",
+      "description": "사절단장 서라은의 말을 옮기는 역관. 서라은이 하지 못한 말까지 기록에 남긴다."
+    },
+    {
+      "source": "윤해원",
+      "target": "겐슈",
+      "kind": "협상 상대",
+      "visibility": "rumor",
+      "rumorHint": "해동 역관과 동영 사절이 공식 회담이 끝난 뒤 따로 만난다는 풍문이 있다.",
+      "description": "협상장에서 두 통역이 서로의 침묵을 먼저 읽는다는 이야기가 있다."
+    },
+    {
+      "source": "설봉",
+      "target": "문하진",
+      "kind": "산문·선도",
+      "visibility": "public",
+      "description": "해동 산사의 무승과 선도 종사. 수행의 길은 달라도 해안을 지키는 뜻은 같다."
+    },
+    {
+      "source": "설봉",
+      "target": "진구해",
+      "kind": "원수",
+      "visibility": "public",
+      "description": "팔번선단이 해안 사찰을 약탈한 뒤로 설봉이 직접 추적하는 원수."
+    },
+    {
+      "source": "장태무",
+      "target": "강여진",
+      "kind": "행수·잠수꾼",
+      "visibility": "public",
+      "description": "해운상단 행수 장태무가 가장 위험한 바닷일을 맡기는 잠수꾼."
+    },
+    {
+      "source": "강여진",
+      "target": "양초옥",
+      "kind": "바다의 은인",
+      "visibility": "secret",
+      "description": "적선의 항해사 양초옥이 폭풍 속에서 강여진을 건져 올린 적이 있어, 둘은 서로를 쏘지 못한다."
+    },
+    {
+      "source": "카게모리 렌",
+      "target": "겐슈",
+      "kind": "검주·사절",
+      "visibility": "public",
+      "description": "막부의 신임을 되찾으려는 검주와, 그 뜻을 외교로 뒷받침하는 오산 선승."
+    },
+    {
+      "source": "겐슈",
+      "target": "주연녕",
+      "kind": "감합 사절",
+      "visibility": "rumor",
+      "rumorHint": "동영 선승이 공주의 처소 근처에서 목격되었다는 소문이 있다.",
+      "description": "감합 무역 사절과 연화공주가 예부를 거치지 않는 서신을 주고받는다."
+    },
+    {
+      "source": "시마 고헤이",
+      "target": "사나다 진",
+      "kind": "라이벌",
+      "visibility": "public",
+      "description": "같은 배로 바다를 건너온 두 검객. 한 번 검을 겨룬 뒤 승부를 미뤄 두었다."
+    },
+    {
+      "source": "시마 고헤이",
+      "target": "공손휘",
+      "kind": "도전",
+      "visibility": "public",
+      "description": "중원 고수와의 진검 승부를 찾던 시마 고헤이가 점창의 젊은 천재 공손휘에게 도전장을 보냈다."
+    },
+    {
+      "source": "아야메",
+      "target": "오노데라 사요",
+      "kind": "두령·후원자",
+      "visibility": "public",
+      "description": "시노비 두령 아야메에게 배와 은신처를 내주는 사카이 상인."
+    },
+    {
+      "source": "오노데라 사요",
+      "target": "정소란",
+      "kind": "거래처",
+      "visibility": "public",
+      "description": "비단과 유황을 사고파는 동영 상인과 휘주상방 장궤. 서로 값을 깎는 일이 즐거운 거래 상대다."
+    },
+    {
+      "source": "아야메",
+      "target": "진파치",
+      "kind": "두령·하급",
+      "visibility": "public",
+      "description": "말이 앞서는 하급 시노비 진파치를 아야메가 엄하게 가르친다."
+    },
+    {
+      "source": "진구해",
+      "target": "구로다 마사키",
+      "kind": "두목·부두목",
+      "visibility": "public",
+      "description": "이익으로만 묶인 팔번선단의 두 우두머리."
+    },
+    {
+      "source": "진구해",
+      "target": "용사해",
+      "kind": "밀거래",
+      "visibility": "rumor",
+      "rumorHint": "장강수로채 배가 팔번선단 깃발을 내린 배와 나란히 정박한 것을 보았다는 뱃사람들이 있다.",
+      "description": "장강 하구에서 두 수채가 밀무역 물자를 주고받는다는 의혹."
+    },
+    {
+      "source": "임소진",
+      "target": "진구해",
+      "kind": "추격",
+      "visibility": "public",
+      "description": "해남파 창해전주 임소진이 남해 해로를 노리는 팔번선단을 쫓는다."
+    },
+    {
+      "source": "구로다 마사키",
+      "target": "사나다 진",
+      "kind": "동문",
+      "visibility": "secret",
+      "description": "어린 시절 같은 도장에서 검을 배운 사형제. 사나다 진은 아직 구로다가 왜구가 된 것을 모른다."
+    },
+    {
+      "source": "진구해",
+      "target": "양초옥",
+      "kind": "두목·항해사",
+      "visibility": "public",
+      "description": "약탈을 원하는 두목과 밀무역으로 살길을 찾자는 항해사의 팽팽한 갈등."
+    },
+    {
+      "source": "진홍옥",
+      "target": "탁노삼",
+      "kind": "수배",
+      "visibility": "public",
+      "description": "금의위 진무 진홍옥이 수군 화약고에서 달아난 탁노삼을 수배 중이다."
+    },
+    {
+      "source": "석도형",
+      "target": "한채운",
+      "kind": "총포두·포두",
+      "visibility": "public",
+      "description": "낙양 육선문의 기둥인 총포두와 그 오른팔 포두."
+    },
+    {
+      "source": "석도형",
+      "target": "진홍옥",
+      "kind": "관할 다툼",
+      "visibility": "public",
+      "description": "큰 사건마다 금의위가 가로채 가는 탓에 육선문 총포두와 금의위 진무가 자주 부딪친다."
+    },
+    {
+      "source": "한채운",
+      "target": "초홍",
+      "kind": "거래",
+      "visibility": "public",
+      "description": "육선문 포두와 하오문 향주. 정보를 주고받지만 서로에게 빚은 지지 않는다."
+    },
+    {
+      "source": "한채운",
+      "target": "장삼석",
+      "kind": "상관·신참",
+      "visibility": "public",
+      "description": "엄한 포두 한채운이 귀가 밝은 신참 포쾌 장삼석을 길러 낸다."
+    },
+    {
+      "source": "구노인",
+      "target": "당서율",
+      "kind": "검험 협력",
+      "visibility": "public",
+      "description": "무림맹 검험관 당서율이 독살 시신을 볼 때마다 낙양 관아의 늙은 오작을 몰래 찾아온다."
+    },
+    {
+      "source": "석도형",
+      "target": "구노인",
+      "kind": "총포두·오작",
+      "visibility": "public",
+      "description": "석도형이 가장 믿는 증언은 살아 있는 사람이 아니라 구노인이 읽어 낸 시신이다."
+    },
+    {
+      "source": "왕계훈",
+      "target": "정소란",
+      "kind": "대행수·장궤",
+      "visibility": "public",
+      "description": "휘주상방의 돈줄을 쥔 대행수와 그 장부를 지키는 장궤."
+    },
+    {
+      "source": "왕계훈",
+      "target": "사마천명",
+      "kind": "담합",
+      "visibility": "rumor",
+      "rumorHint": "두 사람이 같은 날 같은 찻집에 들렀다는 이야기가 장터에 돈다.",
+      "description": "휘주상방과 사마세가가 낙양·강남 상권을 나눠 갖기로 했다는 의혹."
+    },
+    {
+      "source": "정소란",
+      "target": "금소영",
+      "kind": "흥정 라이벌",
+      "visibility": "public",
+      "description": "운임과 보상을 두고 만날 때마다 맞붙는 두 장궤."
+    },
+    {
+      "source": "관대웅",
+      "target": "방철",
+      "kind": "옛 표사",
+      "visibility": "public",
+      "description": "관대웅이 내친 옛 표사가 휘주상방의 호위무사장이 되었다. 둘은 길에서 마주쳐도 인사하지 않는다."
+    },
+    {
+      "source": "설무령",
+      "target": "설오",
+      "kind": "궁주·장로",
+      "visibility": "public",
+      "description": "녹아 가는 빙하의 숫자를 궁주에게만 보고하는 늙은 장로."
+    },
+    {
+      "source": "탁설",
+      "target": "소빙",
+      "kind": "대주·길잡이",
+      "visibility": "public",
+      "description": "설랑대주 탁설이 중원 행에 데려온 견습 무녀 길잡이."
+    },
+    {
+      "source": "류단비",
+      "target": "최득산",
+      "kind": "당주·제자",
+      "visibility": "public",
+      "description": "약선당주 류단비가 산삼 캐는 일을 믿고 맡기는 심마니 출신 제자."
+    },
+    {
+      "source": "홍칠문",
+      "target": "두칠",
+      "kind": "방주·분타주",
+      "visibility": "public",
+      "description": "방주 홍칠문이 낙양을 맡긴 칠결 분타주."
+    },
+    {
+      "source": "두칠",
+      "target": "소소락",
+      "kind": "분타주·제자",
+      "visibility": "public",
+      "description": "사고뭉치 소소락 때문에 늘 머리를 싸매는 분타주."
+    },
+    {
+      "source": "소소락",
+      "target": "구석",
+      "kind": "형제 같은 사이",
+      "visibility": "public",
+      "description": "소소락이 동생처럼 부리는 일결 거지. 낙양 골목의 지름길은 구석이 다 안다."
     }
   ],
   "backgrounds": {
