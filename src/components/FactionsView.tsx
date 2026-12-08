@@ -330,10 +330,10 @@ export const FactionsView: React.FC<FactionsViewProps> = ({
           <div className="detail-section">
             <div className="detail-section-head">
               <h3 className="detail-section-title">
-                👤 {activeFaction.name === '무림맹' ? '무림맹 본부 · 파견 요원' : '소속 인물'} (
+                👤 {activeFaction.name === '무림맹' ? '무림맹 본부 · 파견 무인' : '소속 인물'} (
                 {activeFaction.name === '무림맹'
                   ? activeMembers.filter(
-                      (m) => !m.title.includes('특수임무대') && !m.title.includes('책무실')
+                      (m) => !m.title.includes('암행대') && !m.title.includes('문서각')
                     ).length
                   : activeMembers.length}
                 명)
@@ -343,7 +343,7 @@ export const FactionsView: React.FC<FactionsViewProps> = ({
             <div className="portrait-grid">
               {(activeFaction.name === '무림맹'
                 ? activeMembers.filter(
-                    (m) => !m.title.includes('특수임무대') && !m.title.includes('책무실')
+                    (m) => !m.title.includes('암행대') && !m.title.includes('문서각')
                   )
                 : activeMembers
               ).map((ch) => {
@@ -380,14 +380,14 @@ export const FactionsView: React.FC<FactionsViewProps> = ({
             </div>
           </div>
 
-          {/* 무림맹 직할 책무실 */}
+          {/* 무림맹 직할 문서각 */}
           {activeFaction.name === '무림맹' &&
-            activeMembers.some((m) => m.title.includes('책무실')) && (
+            activeMembers.some((m) => m.title.includes('문서각')) && (
               <div className="detail-section affiliated-section">
                 <div className="detail-section-head">
                   <h3 className="detail-section-title">
-                    📜 직할 책무실 · 행정·장부·책략 (
-                    {activeMembers.filter((m) => m.title.includes('책무실')).length}명)
+                    📜 직할 문서각 · 행정·장부·책략 (
+                    {activeMembers.filter((m) => m.title.includes('문서각')).length}명)
                   </h3>
                   <span className="muted-hint">
                     무림맹의 행정·문서·물류·장부와 전략 실무를 총괄하는 직할 부서
@@ -395,7 +395,7 @@ export const FactionsView: React.FC<FactionsViewProps> = ({
                 </div>
                 <div className="portrait-grid">
                   {activeMembers
-                    .filter((m) => m.title.includes('책무실'))
+                    .filter((m) => m.title.includes('문서각'))
                     .map((ch) => {
                       const roles = getCharacterRoles(ch);
                       return (
@@ -434,22 +434,22 @@ export const FactionsView: React.FC<FactionsViewProps> = ({
               </div>
             )}
 
-          {/* 무림맹 직할 특수임무대 (흑복 정예) */}
+          {/* 무림맹 직할 암행대 (흑의 정예) */}
           {activeFaction.name === '무림맹' &&
-            activeMembers.some((m) => m.title.includes('특수임무대')) && (
+            activeMembers.some((m) => m.title.includes('암행대')) && (
               <div className="detail-section affiliated-section">
                 <div className="detail-section-head">
                   <h3 className="detail-section-title">
-                    ⚔️ 직할 특수임무대 · 흑복 정예 (
-                    {activeMembers.filter((m) => m.title.includes('특수임무대')).length}명)
+                    ⚔️ 직할 암행대 · 흑의 정예 (
+                    {activeMembers.filter((m) => m.title.includes('암행대')).length}명)
                   </h3>
                   <span className="muted-hint">
-                    맹주 직속으로 고위험 은밀 작전을 전담하는 무림맹 흑복 특수부대
+                    맹주 직속으로 고위험 은밀 작전을 전담하는 무림맹 흑의 정예대
                   </span>
                 </div>
                 <div className="portrait-grid">
                   {activeMembers
-                    .filter((m) => m.title.includes('특수임무대'))
+                    .filter((m) => m.title.includes('암행대'))
                     .map((ch) => {
                       const roles = getCharacterRoles(ch);
                       return (
